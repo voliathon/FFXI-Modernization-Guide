@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "source_catalog_sha256": "231948a1636f60e48e35a90f2a0a2757c30eda28d0b2173c4f4d5ecf06271ceb",
+  "source_catalog_sha256": "90d0655a4d670202481c2584b20a1d0023ebe7e92f074ceec30f03cb44cb4e0a",
   "shards": [
     {
       "id": "zones",
@@ -13,12 +13,6 @@
       "file": "characters.json",
       "sha256": "ce7eacf22cb73a88f63478ae47eb40540c0bbc332ec9efe0f950fb794152113f",
       "entry_count": 265
-    },
-    {
-      "id": "equipment",
-      "file": "equipment.json",
-      "sha256": "1087655e640b9f41151da174feb434c282b706acac7523ca5029b6725e3eb8af",
-      "entry_count": 22803
     },
     {
       "id": "entities",
@@ -43,6 +37,246 @@
       "file": "images.json",
       "sha256": "8ac9f0c14b751bfcd9731da6e1d17946110a64e758c4ee655abe35c21f692b4c",
       "entry_count": 1482
+    },
+    {
+      "id": "equipment_hume_head",
+      "file": "equipment_hume_head.json",
+      "sha256": "74ea6f07015489a2496e4c11a19dbb04511e9bf4adec483a8650c078aad2f653",
+      "entry_count": 781
+    },
+    {
+      "id": "equipment_hume_body",
+      "file": "equipment_hume_body.json",
+      "sha256": "043a319a5fdb73a48b0a847ed48ef566ac551afd97bc586e2973b8f2f15b7934",
+      "entry_count": 886
+    },
+    {
+      "id": "equipment_hume_hands",
+      "file": "equipment_hume_hands.json",
+      "sha256": "1847ce8821f11b21dff8def1a9d470963b96fbfef8846fde8eb351ccff02a9b1",
+      "entry_count": 597
+    },
+    {
+      "id": "equipment_hume_legs",
+      "file": "equipment_hume_legs.json",
+      "sha256": "108d9c92eb0d6e7948be0bec7af61482e99e6f6c52fdd04f2475dfaa08ca11a5",
+      "entry_count": 651
+    },
+    {
+      "id": "equipment_hume_feet",
+      "file": "equipment_hume_feet.json",
+      "sha256": "7360b960f76614e53a5629cb05f3c39c4f5c7ee775b1b2fa980480303c72d906",
+      "entry_count": 598
+    },
+    {
+      "id": "equipment_hume_main",
+      "file": "equipment_hume_main.json",
+      "sha256": "0837fa03effc95bbe4739fd8db41fb7901ab2a7aa864c2c1e776736e4f49c31f",
+      "entry_count": 1631
+    },
+    {
+      "id": "equipment_hume_sub",
+      "file": "equipment_hume_sub.json",
+      "sha256": "b395c6f16ac4bd2d6c71923e2efe737c292f460d334a4384d388f983109efd0f",
+      "entry_count": 1098
+    },
+    {
+      "id": "equipment_hume_range",
+      "file": "equipment_hume_range.json",
+      "sha256": "5b68977ab2b0172b8db6b3938c4508af2d3b6da483733a12eec7a6939dcbd8ba",
+      "entry_count": 260
+    },
+    {
+      "id": "equipment_elvaan_head",
+      "file": "equipment_elvaan_head.json",
+      "sha256": "2ed39dcd9be54be56bf1035779674886cd5706591e9d66df3bd08b336257736f",
+      "entry_count": 780
+    },
+    {
+      "id": "equipment_elvaan_body",
+      "file": "equipment_elvaan_body.json",
+      "sha256": "7c32ffd1834e63cc47117f242a766ae5fa386468aab7db767a55912efecb7f3c",
+      "entry_count": 885
+    },
+    {
+      "id": "equipment_elvaan_hands",
+      "file": "equipment_elvaan_hands.json",
+      "sha256": "7be5fdeb8678d0a0986f02003f82c89b72aa670766ba0f57b5a6e6fd87d40b00",
+      "entry_count": 596
+    },
+    {
+      "id": "equipment_elvaan_legs",
+      "file": "equipment_elvaan_legs.json",
+      "sha256": "0e289f9414d2e016bd0c6e8181634f1d43f814ba6d7ade8ba97cc87d359edfaa",
+      "entry_count": 651
+    },
+    {
+      "id": "equipment_elvaan_feet",
+      "file": "equipment_elvaan_feet.json",
+      "sha256": "a65b64c929495ff1dd318bae45bd32a137627af2d3fab9337f5dc17384a8f7f9",
+      "entry_count": 596
+    },
+    {
+      "id": "equipment_elvaan_main",
+      "file": "equipment_elvaan_main.json",
+      "sha256": "83c59c72383ebaa2a197a447984ed25bd9f461a2827da324dad5b68ee52368cd",
+      "entry_count": 1625
+    },
+    {
+      "id": "equipment_elvaan_sub",
+      "file": "equipment_elvaan_sub.json",
+      "sha256": "ac882651a603b5f118a1a4f101865a55a5c5f032494f4845e2152b3ab1c14846",
+      "entry_count": 1099
+    },
+    {
+      "id": "equipment_elvaan_range",
+      "file": "equipment_elvaan_range.json",
+      "sha256": "6d04bd31b6077b2207e16269007345ebe1b15a98b98c9c2d7e7b470cb806854a",
+      "entry_count": 260
+    },
+    {
+      "id": "equipment_tarutaru_head",
+      "file": "equipment_tarutaru_head.json",
+      "sha256": "84cd08f8a07cbaafda65c7bc74141c12f27006a57b4b050056cbab235a466672",
+      "entry_count": 400
+    },
+    {
+      "id": "equipment_tarutaru_body",
+      "file": "equipment_tarutaru_body.json",
+      "sha256": "d359070cec9e0f82686bf7c68238be8a6c9a4b001839b53fd2f8e7af32dcafe1",
+      "entry_count": 481
+    },
+    {
+      "id": "equipment_tarutaru_hands",
+      "file": "equipment_tarutaru_hands.json",
+      "sha256": "5f7774f75fab52e87a6748835ed5ae325f6d2bd964b1710cfb575c1f101a377f",
+      "entry_count": 304
+    },
+    {
+      "id": "equipment_tarutaru_legs",
+      "file": "equipment_tarutaru_legs.json",
+      "sha256": "ac629c6b13c2df93d8e3de502307ddabbf3fc1c644d77ae53ed102abc259816f",
+      "entry_count": 350
+    },
+    {
+      "id": "equipment_tarutaru_feet",
+      "file": "equipment_tarutaru_feet.json",
+      "sha256": "8ff1d97adc82afb2cd1f005a2f4029adc629b4cb77c84e4324181a4172e89a7d",
+      "entry_count": 308
+    },
+    {
+      "id": "equipment_tarutaru_main",
+      "file": "equipment_tarutaru_main.json",
+      "sha256": "2ed9346a2c1cedcc24ac5818028872d1dce4e2c5d188416337f066eb2c2552b0",
+      "entry_count": 811
+    },
+    {
+      "id": "equipment_tarutaru_sub",
+      "file": "equipment_tarutaru_sub.json",
+      "sha256": "94fbfbb3164694689d4b6dc7b464e17a4fa7f2d41de63b5a4f43f8b77728edec",
+      "entry_count": 551
+    },
+    {
+      "id": "equipment_tarutaru_range",
+      "file": "equipment_tarutaru_range.json",
+      "sha256": "aa4992324ac256bf5587f6a95952cced54a4ec66c6affaf436b15cfb3ca94eac",
+      "entry_count": 130
+    },
+    {
+      "id": "equipment_mithra_head",
+      "file": "equipment_mithra_head.json",
+      "sha256": "28a0d7491e5e0df1c8490cfaac4d4ae1feedce427f83f6e0ffebe7224b8bacf3",
+      "entry_count": 389
+    },
+    {
+      "id": "equipment_mithra_body",
+      "file": "equipment_mithra_body.json",
+      "sha256": "9002f02cbbf3c52e8cf04a95ae51a32e0dd7c25c781db9083c929bd2ca967020",
+      "entry_count": 441
+    },
+    {
+      "id": "equipment_mithra_hands",
+      "file": "equipment_mithra_hands.json",
+      "sha256": "ac52bec73b1345f62084b0c55dd6be4f11e8d03f700b79ff7cbb23e0293b31c9",
+      "entry_count": 297
+    },
+    {
+      "id": "equipment_mithra_legs",
+      "file": "equipment_mithra_legs.json",
+      "sha256": "4979c59be2a709aa500956c12603a9d5ae0ef8c0e377fcd688f6dd8032757f59",
+      "entry_count": 324
+    },
+    {
+      "id": "equipment_mithra_feet",
+      "file": "equipment_mithra_feet.json",
+      "sha256": "6c39c7b99477405ba093bffdb7fdc9d0b2e01eeda7902db5802e03d5a0e2472e",
+      "entry_count": 298
+    },
+    {
+      "id": "equipment_mithra_main",
+      "file": "equipment_mithra_main.json",
+      "sha256": "89703f3d5896556e8144dd36fbc9a66402a0ed2747ea4e33fb0fb5a6e7d95ecf",
+      "entry_count": 814
+    },
+    {
+      "id": "equipment_mithra_sub",
+      "file": "equipment_mithra_sub.json",
+      "sha256": "aaf1d6df1084ee16dc6412d929b4024a409781d5ff5d31e671f2093a6fc805a0",
+      "entry_count": 545
+    },
+    {
+      "id": "equipment_mithra_range",
+      "file": "equipment_mithra_range.json",
+      "sha256": "fb43a9776ab4d46e3d691ceb4c198a67d86f557382e9763cc53b707c9239e92a",
+      "entry_count": 130
+    },
+    {
+      "id": "equipment_galka_head",
+      "file": "equipment_galka_head.json",
+      "sha256": "b0e60e5da6a8ae13689f9de5822c7375a3ee446f18d76e12b9934ff696ead8fb",
+      "entry_count": 389
+    },
+    {
+      "id": "equipment_galka_body",
+      "file": "equipment_galka_body.json",
+      "sha256": "ce7feb5111d89234af059a832095724db18e36700c415552d91b26e604be5601",
+      "entry_count": 441
+    },
+    {
+      "id": "equipment_galka_hands",
+      "file": "equipment_galka_hands.json",
+      "sha256": "6f6350d48c6ecd551b43534efcb4fedf7e1c2b0291ae13108aacc63dd427d498",
+      "entry_count": 297
+    },
+    {
+      "id": "equipment_galka_legs",
+      "file": "equipment_galka_legs.json",
+      "sha256": "c0dd472e0ca431bee2bcfbcfd1a1c27ed5b0d295fa7f5dc3e8a8fb17acd1a07f",
+      "entry_count": 324
+    },
+    {
+      "id": "equipment_galka_feet",
+      "file": "equipment_galka_feet.json",
+      "sha256": "647d4ad4211154e0ab21c08a1c832fc6b307d32e8035750c247c31c844cf71c6",
+      "entry_count": 297
+    },
+    {
+      "id": "equipment_galka_main",
+      "file": "equipment_galka_main.json",
+      "sha256": "c4089b1363701b12d4605fffb5131f870fcf8e312938b4aa330ceff9a4ca8442",
+      "entry_count": 808
+    },
+    {
+      "id": "equipment_galka_sub",
+      "file": "equipment_galka_sub.json",
+      "sha256": "47b0cf2e139ca696dc5aa680e124feff44fdec186d27007ed47ca31bdf5d4d21",
+      "entry_count": 550
+    },
+    {
+      "id": "equipment_galka_range",
+      "file": "equipment_galka_range.json",
+      "sha256": "65e3827ce4b8fcc319587c0ecee081ad393afb2886b669b6166d5dcf0380cf52",
+      "entry_count": 130
     }
   ]
 }
