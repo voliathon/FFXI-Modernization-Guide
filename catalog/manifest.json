@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "source_catalog_sha256": "231948a1636f60e48e35a90f2a0a2757c30eda28d0b2173c4f4d5ecf06271ceb",
+  "shards": [
+    {
+      "id": "zones",
+      "file": "zones.json",
+      "sha256": "a5d986253e7871a6cca27ada3bf0a61340546ef6c11b2e025e90ec12ddfc0d27",
+      "entry_count": 532
+    },
+    {
+      "id": "characters",
+      "file": "characters.json",
+      "sha256": "ce7eacf22cb73a88f63478ae47eb40540c0bbc332ec9efe0f950fb794152113f",
+      "entry_count": 265
+    },
+    {
+      "id": "equipment",
+      "file": "equipment.json",
+      "sha256": "1087655e640b9f41151da174feb434c282b706acac7523ca5029b6725e3eb8af",
+      "entry_count": 22803
+    },
+    {
+      "id": "entities",
+      "file": "entities.json",
+      "sha256": "68818625d2ed24a2f176b11316f94b42ac6cba7476db5753844015716df8522b",
+      "entry_count": 2878
+    },
+    {
+      "id": "effects",
+      "file": "effects.json",
+      "sha256": "0e5070b5c1cc9d2d0672c010e6537a8955065080a9284b03f7e307a644f55572",
+      "entry_count": 6569
+    },
+    {
+      "id": "objects",
+      "file": "objects.json",
+      "sha256": "b0d63e5754bcf3f16ebb521cc2158d846c3ca933d920804661edbfe75e75d235",
+      "entry_count": 648
+    },
+    {
+      "id": "images",
+      "file": "images.json",
+      "sha256": "8ac9f0c14b751bfcd9731da6e1d17946110a64e758c4ee655abe35c21f692b4c",
+      "entry_count": 1482
+    }
+  ]
+}
